@@ -1,0 +1,14 @@
+C:\C++\Lab9\Lab9\obj\Debug\net8.0\Lab9.GeneratedMSBuildEditorConfig.editorconfig
+C:\C++\Lab9\Lab9\obj\Debug\net8.0\Lab9.AssemblyInfoInputs.cache
+C:\C++\Lab9\Lab9\obj\Debug\net8.0\Lab9.AssemblyInfo.cs
+C:\C++\Lab9\Lab9\obj\Debug\net8.0\Lab9.csproj.CoreCompileInputs.cache
+C:\C++\Lab9\Lab9\bin\Debug\net8.0\Lab9.exe
+C:\C++\Lab9\Lab9\bin\Debug\net8.0\Lab9.deps.json
+C:\C++\Lab9\Lab9\bin\Debug\net8.0\Lab9.runtimeconfig.json
+C:\C++\Lab9\Lab9\bin\Debug\net8.0\Lab9.dll
+C:\C++\Lab9\Lab9\bin\Debug\net8.0\Lab9.pdb
+C:\C++\Lab9\Lab9\obj\Debug\net8.0\Lab9.dll
+C:\C++\Lab9\Lab9\obj\Debug\net8.0\refint\Lab9.dll
+C:\C++\Lab9\Lab9\obj\Debug\net8.0\Lab9.pdb
+C:\C++\Lab9\Lab9\obj\Debug\net8.0\Lab9.genruntimeconfig.cache
+C:\C++\Lab9\Lab9\obj\Debug\net8.0\ref\Lab9.dll
